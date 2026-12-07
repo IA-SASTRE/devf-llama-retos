@@ -1,0 +1,16 @@
+# Entornos y dependencias
+.venv/
+venv/
+__pycache__/
+*.pyc
+# Modelos y pesos (se descargan aparte)
+model-base/
+*.safetensors
+*.bin
+*.gguf
+# Secretos
+.env
+# Sistema
+.DS_Store
+*.log
+/tmp-pip
