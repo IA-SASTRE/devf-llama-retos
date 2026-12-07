@@ -1,0 +1,10 @@
+pypdf
+fpdf2
+scikit-learn
+groq
+python-dotenv
+# Embeddings preferidos (opcional, descarga torch ~800 MB):
+# Si no se puede instalar, el código usa TF-IDF (scikit-learn) automáticamente.
+sentence-transformers
+# Solo para abrir el notebook:
+# jupyterlab
