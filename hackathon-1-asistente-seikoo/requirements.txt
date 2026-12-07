@@ -1,0 +1,17 @@
+# Dependencias del Asistente EHS de Seikoo (Hackathon 1)
+# Instalar con: pip install -r requirements.txt
+
+# Generación de los PDF del corpus normativo
+reportlab>=4.0
+
+# Lectura de PDF para el RAG
+pypdf>=4.0
+
+# Cliente de Llama 3.1 vía Groq
+groq>=0.11
+
+# Interfaz web
+streamlit>=1.36
+
+# Variables de entorno (.env)
+python-dotenv>=1.0
