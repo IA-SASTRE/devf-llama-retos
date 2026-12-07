@@ -1,0 +1,8 @@
+# Instalación de PyTorch para CPU (Linux). Ver README.md
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+transformers
+peft
+datasets
+accelerate
+matplotlib
