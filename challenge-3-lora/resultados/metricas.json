@@ -1,0 +1,66 @@
+{
+  "modelo_base": "./model-base",
+  "dataset": "data/dataset-seikoo.jsonl",
+  "n_pares_total": 43,
+  "n_entrenamiento": 35,
+  "n_evaluacion": 8,
+  "epocas": 1,
+  "batch_size": 2,
+  "learning_rate": 0.0002,
+  "max_len": 256,
+  "lora_config": {
+    "r": 8,
+    "lora_alpha": 16,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "lora_dropout": 0.05,
+    "task_type": "CAUSAL_LM"
+  },
+  "loss_inicial_evaluacion": 2.8907,
+  "loss_final_evaluacion": 2.7077,
+  "mejora_loss": 0.183,
+  "mejora_porcentual": 6.33,
+  "historial_loss_entrenamiento": [
+    {
+      "paso": 2,
+      "loss": 2.6474
+    },
+    {
+      "paso": 4,
+      "loss": 2.7859
+    },
+    {
+      "paso": 6,
+      "loss": 2.7452
+    },
+    {
+      "paso": 8,
+      "loss": 2.7086
+    },
+    {
+      "paso": 10,
+      "loss": 2.6264
+    },
+    {
+      "paso": 12,
+      "loss": 2.6447
+    },
+    {
+      "paso": 14,
+      "loss": 2.6948
+    },
+    {
+      "paso": 16,
+      "loss": 2.6272
+    },
+    {
+      "paso": 18,
+      "loss": 2.665
+    }
+  ],
+  "tiempo_total_segundos": 471.1,
+  "ejemplo_antes": "La política de prevención de riesgos psicosociales es una estrategia que se enfoca en la reducción de los riesgos psicosociales en la empresa. La política de prevención de riesgos psicosociales incluye la implementación de medidas de seguridad, la educación y la capacitación de los empleados sobre los riesgos psicosociales y la regulación de las prácticas laborales.\n\nLa",
+  "ejemplo_despues": "La política de prevención de riesgos psicosociales de Seikoo incluye la siguiente información:\n\n1. El personal de Seikoo es responsable de la implementación y seguimiento de la política de prevención de riesgos psicosociales.\n2. Seikoo tiene un sistema de seguimiento de la política de prevención de riesgos psicosociales, que incluye la evaluación de la implementación y segu"
+}
